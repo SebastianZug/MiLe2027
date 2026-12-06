@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="alternate" hreflang="de" href="https://sebastianzug.github.io/MiLe2027/">
+<title>MiLe 2027 — Autonomous Micromobility and Smart Last-Mile Logistics</title>
+<meta name="description" content="3rd workshop on autonomous micromobility and smart last-mile logistics. Express your interest in contributing.">
+<style>
+  :root{
+    --blue:#0066b2;
+    --dark:#003e6e;
+    --ink:#1c2226;
+    --muted:#5d6b78;
+    --line:#dde3e8;
+    --bg:#ffffff;
+    --bg-soft:#f2f4f6;
+    --maxw:1080px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Lato",Roboto,Helvetica,Arial,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+
+  /* ---------- Kopf ---------- */
+  header{background:var(--dark);color:#fff;padding:56px 0 48px}
+  header .wrap{position:relative}
+  .lang{position:absolute;top:-30px;right:24px;font-size:.9rem;opacity:.9}
+  .lang a{color:#fff}
+  .lang strong{font-weight:700}
+  header .eyebrow{font-size:.95rem;letter-spacing:.02em;opacity:.85;margin:0 0 18px}
+  header .eyebrow strong{font-weight:700}
+  header h1{margin:0 0 6px;font-size:clamp(1.6rem,4.2vw,2.5rem);line-height:1.18;font-weight:700}
+  header .series{font-size:clamp(1.15rem,2.6vw,1.5rem);font-weight:700;margin:0 0 14px}
+  header .meta{font-size:1rem;opacity:.9;margin:18px 0 0;display:flex;flex-wrap:wrap;gap:6px 18px}
+  header .meta span{white-space:nowrap}
+
+  /* ---------- Banner ---------- */
+  .signup{background:var(--blue);color:#fff;padding:20px 0}
+  .signup .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 24px}
+  .signup p{margin:0;font-size:1.02rem}
+  .signup .btn{display:inline-block;background:#fff;color:var(--dark);padding:10px 20px;font-weight:700;text-decoration:none;white-space:nowrap}
+  .signup .btn:hover,.signup .btn:focus-visible{background:var(--bg-soft)}
+
+  /* ---------- Abschnitte ---------- */
+  section{padding:44px 0}
+  section + section{border-top:1px solid var(--line)}
+  h2{font-size:1.35rem;color:var(--dark);margin:0 0 4px;font-weight:700}
+  h2 + .rule{height:2px;background:var(--blue);margin:0 0 20px;width:100%}
+  h3{font-size:1.02rem;color:var(--dark);margin:22px 0 4px;font-weight:700}
+  p{margin:0 0 14px}
+  .lead{font-size:1.06rem}
+  a{color:var(--blue)}
+  a:hover{text-decoration:none}
+  .small{font-size:.94rem}
+  .muted{color:var(--muted)}
+  .note{background:var(--bg-soft);padding:16px 18px;margin:20px 0 0;font-size:.95rem}
+
+  /* ---------- Mitwirkungs-Karten ---------- */
+  .roles{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin:6px 0 26px}
+  .role{border:1px solid var(--line);border-top:3px solid var(--blue);padding:20px 22px}
+  .role h3{margin:0 0 8px}
+  .role p{margin:0;font-size:.97rem}
+
+  .actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+  .btn-main,.btn-alt{
+    display:inline-block;padding:12px 22px;font-weight:700;text-decoration:none;font-size:1rem;
+  }
+  .btn-main{background:var(--blue);color:#fff}
+  .btn-main:hover,.btn-main:focus-visible{background:var(--dark)}
+  .btn-alt{border:2px solid var(--blue);color:var(--blue);padding:10px 20px}
+  .btn-alt:hover,.btn-alt:focus-visible{background:var(--bg-soft)}
+
+  /* ---------- Foto ---------- */
+  figure{margin:0}
+  figure img{display:block;width:100%;height:auto}
+  figcaption{font-size:.88rem;color:var(--muted);margin-top:8px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px}
+
+  /* ---------- Historie ---------- */
+  table{border-collapse:collapse;width:100%;margin:4px 0 0}
+  td{text-align:left;padding:9px 4px;border-bottom:1px solid var(--line);font-size:.97rem}
+  td:first-child{white-space:nowrap;color:var(--muted);width:6.5em}
+  tr:first-child td{border-top:1px solid var(--line)}
+
+  footer{border-top:1px solid var(--line);padding:26px 0 40px;font-size:.88rem;color:var(--muted)}
+  footer a{color:var(--muted)}
+
+  @media (max-width:760px){
+    .roles{grid-template-columns:1fr;gap:18px}
+    header{padding:40px 0 34px}
+    section{padding:34px 0}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <p class="lang"><a href="../" hreflang="de" lang="de">DE</a> | <strong>EN</strong></p>
+    <p class="eyebrow">Outlook &nbsp;·&nbsp; <strong>MiLe 2027</strong></p>
+    <p class="series">3rd Workshop</p>
+    <h1>Autonomous Micromobility and<br>Smart Last-Mile Logistics</h1>
+    <p class="meta">
+      <span>2027</span>
+      <span>Date and venue to be announced</span>
+    </p>
+  </div>
+</header>
+
+<div class="signup">
+  <div class="wrap">
+    <p><strong>We are planning the next edition:</strong> get involved!</p>
+    <a class="btn" href="#mitwirken">Express interest &rarr;</a>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <h2>About the workshop</h2><div class="rule"></div>
+    <p class="lead">
+      Autonomous delivery and service robots on sidewalks and cycle paths, connected light
+      vehicles and data-driven logistics concepts in urban areas: new solutions are emerging on
+      the last mile, and they have to prove themselves in public space, technically, legally and
+      socially.
+    </p>
+    <p>
+      Following the workshops in Schkeuditz in 2025 and at the
+      German Museum of Technology in Berlin in 2026,
+      we are preparing the third edition. The workshop brings together researchers, manufacturers,
+      operators and public authorities. For 2027 we are looking for partners to help shape the
+      programme.
+    </p>
+  </div>
+</section>
+
+<section id="mitwirken">
+  <div class="wrap">
+    <h2>Contribute to MiLe 2027</h2><div class="rule"></div>
+
+    <div class="roles">
+      <div class="role">
+        <h3>Co-organisation / programme committee</h3>
+        <p>You would like to shape the content of the workshop, set topics, chair a session
+          or review submissions.</p>
+      </div>
+      <div class="role">
+        <h3>Project or demo presentation</h3>
+        <p>You would like to present your research project (e.g. funded by mFUND), a product or
+          a demonstrator at the workshop.</p>
+      </div>
+    </div>
+
+    <p>
+      A short, non-binding message is all it takes. We will get back to you as soon as date
+      and venue are fixed.
+    </p>
+
+    <div class="actions">
+      <a class="btn-main" href="mailto:sebastian.zug@informatik.tu-freiberg.de?subject=Interest%20MiLe%202027&amp;body=Dear%20MiLe%20team%2C%0A%0AI%20am%20interested%20in%20contributing%20to%20the%203rd%20MiLe%20workshop%20in%202027.%0A%0AName%3A%0AInstitution%20/%20project%3A%0A%0AType%20of%20contribution%20%28please%20mark%29%3A%0A%5B%20%5D%20Co-organisation%20/%20programme%20committee%0A%5B%20%5D%20Project%20or%20demo%20presentation%0A%0AShort%20description%20%28optional%29%3A%0A%0A%0ABest%20regards">Send an e-mail &rarr;</a>
+      <!-- FORM: once the form exists, set href and remove the comment markers
+      <a class="btn-alt" href="FORMULAR-URL">Online form</a>
+      -->
+    </div>
+    <p class="small muted" style="margin-top:14px">
+      If no mail program opens, please write directly to
+      <a href="mailto:sebastian.zug@informatik.tu-freiberg.de">sebastian.zug@informatik.tu-freiberg.de</a>,
+      subject “Interest MiLe 2027”.
+    </p>
+  </div>
+</section>
+
+<section id="rueckblick">
+  <div class="wrap">
+    <h2>Looking back</h2><div class="rule"></div>
+    <figure>
+      <img src="../gruppenbild-2026.jpg" width="1600" height="1067" loading="lazy"
+           alt="Group photo of the MiLe 2026 participants in the Digital Sovereignty exhibition space of the German Museum of Technology, Berlin">
+      <figcaption>
+        <span>Participants of the 2nd workshop, 5 November 2026, German Museum of Technology, Berlin</span>
+        <span>Photo: mPACT team</span>
+      </figcaption>
+    </figure>
+
+    <figure style="margin-top:30px">
+      <img src="../gruppenbild-2025.jpg" width="1600" height="1067" loading="lazy"
+           alt="Group photo of the participants of the 1st workshop in Schkeuditz in 2025 with several delivery and service robots on a terrace">
+      <figcaption>
+        <span>Participants of the 1st workshop, May 2025, Schkeuditz</span>
+        <span>Photo: Daniela Böhm, R4R team</span>
+      </figcaption>
+    </figure>
+
+    <h3>Previous workshops</h3>
+    <table>
+      <tr><td>2026</td><td>2nd workshop · German Museum of Technology, Berlin ·
+        <a href="https://sebastianzug.github.io/MiLe2026/">MiLe 2026 website</a></td></tr>
+      <tr><td>2025</td><td>1st workshop · 19–20 May 2025 · Schkeuditz</td></tr>
+    </table>
+  </div>
+</section>
+
+<section id="kontakt">
+  <div class="wrap">
+    <h2>Contact</h2><div class="rule"></div>
+    <h3 style="margin-top:0">Prof. Dr. Sebastian Zug</h3>
+    <p class="small">TU Bergakademie Freiberg, Faculty of Mathematics and Computer Science,
+      Software Technology and Robotics<br>
+      +49 3731 39 2568 ·
+      <a href="mailto:sebastian.zug@informatik.tu-freiberg.de">sebastian.zug@informatik.tu-freiberg.de</a>
+    </p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    MiLe 2027 · 3rd Workshop on Autonomous Micromobility and Smart Last-Mile Logistics ·
+    <a href="#mitwirken">Contribute</a> ·
+    <a href="https://sebastianzug.github.io/MiLe2026/">MiLe 2026</a>
+  </div>
+</footer>
+
+</body>
+</html>
